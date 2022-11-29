@@ -34,7 +34,17 @@ Para el desarrollo del proyecto se trabaja con los siguientes materiales:
 ## **Lista de materiales**
 | Nombre | Cantidad |
 | ------ | :------: |
-| 
+| Base Kobuki YMR-K01-W1 | 1 |
+| Cámara Intel RealSense Depth Camera D435 | 1 |
+| Brazo robótico WidowX 250s | 1 |
+| INTEL NUC - NUC7i5BNH | 1 |
+| RPLIDAR A2M8 360° Laser Range Scanner | 1 |
+| Cámara Web Perfect Choice | 1 |
+| Raspberry Pi 4 | 1 |
+| Sensor de Oxigenación y Frecuencia cardiaca MAX30102 | 1 |
+| Sensor de Temperatura GY-906 | 1 |
+| Protoboard | 1 |
+| Cable | 1 |
 
 * ## Mapeo
 
