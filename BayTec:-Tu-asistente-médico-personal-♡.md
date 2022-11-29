@@ -1,5 +1,5 @@
 Welcome to the BayTec wiki!
-## Equipo
+# EQUIPO
 
 * **Laura Patricia Carrasco Molina** - [laumoli](https://github.com/laumoli)
 * **Manuel Amadeo Villarreal González** - [ManuelAmadeoVillarrealGonzalez](https://github.com/ManuelAmadeoVillarrealGonzalez)
