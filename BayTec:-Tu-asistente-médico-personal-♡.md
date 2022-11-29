@@ -32,7 +32,7 @@ El primer paso fue definir el espacio sobre el que se realizaría el mapeo. Para
 
 Este fue el espacio que se delimitó y sobre el que el robot ejecutaría la navegación. Posteriormente, se realizó la conexión con un control de PS4 para poder controlar los movimientos del LoCoBot y llevarlo a los lugares que se deseaban mapear. (Imagen PS4)
 
-** ### Mapeo y visualización en Rviz
+* ### Mapeo y visualización en Rviz
 
 A continuación, mediante los siguientes comandos de _roslaunch_ se inicializaron los sistemas necesarios para comenzar a navegar en el espacio.
 
