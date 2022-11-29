@@ -29,6 +29,13 @@ en un horario establecido.
 
 # DESARROLLO
 
+Para el desarrollo del proyecto se trabaja con los siguientes materiales:
+
+## **Lista de materiales**
+| Nombre | Cantidad |
+| ------ | :------: |
+| 
+
 * ## Mapeo
 
 Uno de los objetivos de BayTec es llegar a las habitaciones de los pacientes, los cuales tienen una ubicación especifíca y estática. Para poder cumplir con esto, primero fue necesario realizar un mapeo del lugar en el que se trasladaría. Este mapeo consiste en un conjunto de datos e imágenes que representan un espacio físico. El trabajo en conjunto del LIDAR y la cámara 3D del LoCoBot hicieron que fuera posible obtener este mapa. Los pasos que se siguieron son los siguientes:
@@ -73,5 +80,44 @@ Como se puede observar, el mapa
 # REFERENCIAS
 
 ***
+1. INEGI. “ESTADÍSTICAS A PROPÓSITO DEL DÍA INTERNACIONAL DE LAS PERSONAS ADULTAS MAYORES (1º DE OCTUBRE. 29 de Septiembre 2021”. INEGI.web.29 de Septiembre 2021.
+
+1. Jonatan E. Salinas-Avila, Hugo G. Gonzalez-Hernandez, Nashely Martinez-Chan, Carlos M. Bielma-Avendano, Ximena A. Salinas-Molar, and Martin O. Garcia-Garcia.”Assistant Delivery Robot for Nursing Home using ROS: Robotic prototype for medicine delivery and vital signs registration”. In The 2022 5th International Conference on Electronics, Communications and Control Engineering (ICECC 2022).web. 8 de Julio de 2022
+
+1. Y. Cheng and G. Y. Wang, “Mobile robot navigation based on lidar”. 2018 Chinese Control And Decision Conference (CCDC).( 2018): 1243-1246.web.
+
+1. Ramos Leyva, Griselda Amayrani.”SENSOR MAX 30102 CON ARDUINO PARA LA DETECCIÓN DE LA OXIGENACIÓN EN LA SANGRE”. INNOVA INGENIERÍA.no. 6 (2021): 8.web 
+
+1. Cuevas Castañeda, C. C. “Ros-Gazebo. Una Valiosa Herramienta De Vanguardia Para El Desarrollo De La Robótica”. Publicaciones E Investigación, vol. 10, (2016):145-60.web
+
+1. Locsin, Rozzano C. and Hirokazu Ito. "Can humanoid nurse robots replace human nurses." Journal of Nursing 5.1 (2018): 1-6.
+
+1. Hu, John, et al. "An advanced medical robotic system augmenting healthcare capabilities-robotic nursing assistant." 2011 IEEE international conference on robotics and automation. IEEE, 2011.
+
+1. Hu, Guosheng, et al. "When face recognition meets with deep learning: an evaluation of convolutional neural networks for face recognition." Proceedings of the IEEE international conference on computer vision workshops. 2015.
+
+1. Plageras, Andreas P., et al. "Efficient IoT-based sensor BIG Data collection–processing and analysis in smart buildings." Future Generation Computer Systems 82 (2018): 349-357.
+
+1. Singh, Diksha, et al. "TurtleBot: Design and Hardware Component Selection." 2018 International Conference on Computing, Power and Communication Technologies (GUCON). IEEE, 2018.
+
+1. Maalouf, N., Sidaoui, A., Elhajj, I.H. and Asmar, D. (2018), Robotics in Nursing: A Scoping Review. Journal of Nursing Scholarship, 50: 590-600. https://doi.org/10.1111/jnu.12424
+
+1. P. Manikandan, G. Ramesh, G. Likith, D. Sreekanth and G. Durga Prasad, "Smart Nursing Robot for COVID-19 Patients," 2021 International Conference on Advance Computing and Innovative Technologies in Engineering (ICACITE), 2021, pp. 839-842, doi: 10.1109/ICACITE51222.2021.9404698.
+
+1. Park, Hyun Keun, et al. "A nursing robot system for the elderly and the disabled." International Journal of Human-friendly Welfare Robotic Systems (HWRS) 2.4 (2001): 11-16.
+
+1. S. Huang, T. Tanioka, R. Locsin, M. Parker and O. Masory, "Functions of a caring robot in nursing," 2011 7th International Conference on Natural Language Processing and Knowledge Engineering, 2011, pp. 425-429, doi: 10.1109/NLPKE.2011.6138237.
+
+1. Pandey A, Pandey S, Parhi DR. Mobile robot navigation and obstacle avoidance techniques: A review. Int Rob Auto J. 2017;2(3):96-105. DOI: 10.15406/iratj.2017.02.00023
+
+1. Domínguez-Alcón, Carmen. "Ética del cuidado y robots." Cultura de los cuidados 47 (2017): 9-13.
+
+1. Waldow, Vera Regina, and Concha Gérman-Bés. "Tecnologías Avanzadas e Inteligencia Artificial: reflexión sobre desarrollo, tendencias e implicaciones para la Enfermería." Index de Enfermería 29.3 (2020): 142-146.
+
+1. Franco, Florentino Nieto. "Implementación robótica de una visión intencional del cuidado cíclico dirigido al Otro." Revista Ene de Enfermería 11.3 (2017).
+
+1. Vallor, Shannon. "Carebots and caregivers: Sustaining the ethical ideal of care in the twenty-first century." Machine Ethics and Robot Ethics. Routledge, 2020. 137-154.
+
+1. Sparrow, Robert. "Robots in aged care: a dystopian future?." AI & society 31.4 (2016): 445-454.
 
 ***
