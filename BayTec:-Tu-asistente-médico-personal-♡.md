@@ -1,4 +1,12 @@
 Welcome to the BayTec wiki!
+## Equipo
+
+* **Laura Patricia Carrasco Molina** - [laumoli](https://github.com/laumoli)
+* **Manuel Amadeo Villarreal González** - [ManuelAmadeoVillarrealGonzalez](https://github.com/ManuelAmadeoVillarrealGonzalez)
+* **Sergio Alonso Saldaña Millán** - [Alonsomillan](https://github.com/Alonsomillan)
+* **Antony Ibrail Ortega Méndez** - [anthonyibrail](https://github.com/anthonyibrail)
+
+Proyecto de Robótica - Semestre AD 2022
 
 ***
 
