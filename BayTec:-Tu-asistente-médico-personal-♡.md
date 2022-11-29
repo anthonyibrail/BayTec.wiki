@@ -46,6 +46,23 @@ Para el desarrollo del proyecto se trabaja con los siguientes materiales:
 | Protoboard | 1 |
 | Cable | 1 |
 
+La siguiente lista son las librerías que se utilizaron durante el proyecto y dichas librerías se instalan en diferentes dispositivos, además se colocará el comando con el que se instala dicha librería. Cabe mencionar que el lenguaje que se utiliza en el proyecto es Python.
+
+Librerías para [LoCoBot WX250](https://www.trossenrobotics.com/locobot-wx250.aspx):
+
+| Nombre de librería | Comando |
+| ------------------ | :-----: |
+| gTTs | ```pip install gTTs``` |
+| playsound | ```pip install playsound``` |
+
+Librerías para Raspberry Pi 4:
+
+| Nombre de librería | Comando |
+| ------------------ | :-----: |
+| gTTs | ```pip install gTTs``` |
+| playsound | ```pip install playsound``` |
+
+
 * ## Mapeo
 
 Uno de los objetivos de BayTec es llegar a las habitaciones de los pacientes, los cuales tienen una ubicación especifíca y estática. Para poder cumplir con esto, primero fue necesario realizar un mapeo del lugar en el que se trasladaría. Este mapeo consiste en un conjunto de datos e imágenes que representan un espacio físico. El trabajo en conjunto del LIDAR y la cámara 3D del LoCoBot hicieron que fuera posible obtener este mapa. Los pasos que se siguieron son los siguientes:
