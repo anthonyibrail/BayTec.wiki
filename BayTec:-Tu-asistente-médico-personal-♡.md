@@ -5,7 +5,7 @@ Welcome to the BayTec wiki!
 # INTRODUCCIÓN
 
 ***
-Hace un par de años una pandemia golpeó al mundo entero causando que el personal médico se desgastara dando toda la atención posible por atender a las personas infectadas, al mismo tiempo, ellos también se cuidaran más para evitar ser contagiados y así no ser un riesgo para esparcir el coronavirus (COVID‑19) provocado por el virus SARS-CoV-2. Ante esta situación, se plantea una opción para el cuidado de pacientes que requieran una atención **NO** intensiva para la toma de signos vitales y la recolección y entrega de pastillas mediante la tecnología del LocoBot.
+Hace un par de años una pandemia golpeó al mundo entero causando que el personal médico se desgastara dando toda la atención posible por atender a las personas infectadas, al mismo tiempo, ellos también se cuidaran más para evitar ser contagiados y así no ser un riesgo para esparcir el coronavirus (COVID‑19) provocado por el virus SARS-CoV-2. Ante esta situación, se plantea una opción para el cuidado de pacientes que requieran una atención **NO** intensiva para la toma de signos vitales y la recolección y entrega de pastillas mediante la tecnología del [LoCoBot WX250](https://www.trossenrobotics.com/locobot-wx250.aspx).
 
 ***
 
