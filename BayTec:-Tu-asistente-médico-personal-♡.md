@@ -5,12 +5,17 @@ Welcome to the BayTec wiki!
 # INTRODUCCIÓN
 
 ***
+Hace un par de años una pandemia golpeó al mundo entero causando que el personal médico se desgastara dando toda la atención posible por atender a las personas infectadas, al mismo tiempo, ellos también se cuidaran más para evitar ser contagiados y así no ser un riesgo para esparcir el coronavirus (COVID‑19) provocado por el virus SARS-CoV-2. Ante esta situación, se plantea una opción para el cuidado de pacientes que requieran una atención **NO** intensiva para la toma de signos vitales y la recolección y entrega de pastillas mediante la tecnología del LocoBot.
 
 ***
 
 # OBJETIVO
 
 ***
+BayTec será un robot enfermero capaz de realizar la recolección de datos de los principales 
+signos vitales de cada uno de los usuarios, así como hacer la entrega de medicamentos 
+en un horario establecido.
+
 
 ***
 
@@ -51,6 +56,9 @@ Como se puede observar, el mapa
 # CONCLUSIONES
 
 ***
+* BayTec es un asistente médico robótico para personas medianamente estables de salud que requieran atención no intensiva y/o que la zona sea riesgo de contagio.
+
+* El área de oportunidad es grande por lo que es escalable y se puede acondicionar para otros propósitos para el bien del ser humano.
 
 ***
 
