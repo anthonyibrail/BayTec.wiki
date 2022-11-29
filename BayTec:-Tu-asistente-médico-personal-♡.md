@@ -21,18 +21,18 @@ en un horario establecido.
 
 # DESARROLLO
 
-## Mapeo
+## * Mapeo
 
 Uno de los objetivos de BayTec es llegar a las habitaciones de los pacientes, los cuales tienen una ubicación especifíca y estática. Para poder cumplir con esto, primero fue necesario realizar un mapeo del lugar en el que se trasladaría. Este mapeo consiste en un conjunto de datos e imágenes que representan un espacio físico. El trabajo en conjunto del LIDAR y la cámara 3D del LoCoBot hicieron que fuera posible obtener este mapa. Los pasos que se siguieron son los siguientes:
 
-### Setup inicial y definición del espacio de trabajo
+### ** Setup inicial y definición del espacio de trabajo
 
 El primer paso fue definir el espacio sobre el que se realizaría el mapeo. Para esto, el equipo construyó dos habitaciones con estructuras de madera, los cuales se colocaron en un cuarto más grande. (Imagen salón)
 
 
 Este fue el espacio que se delimitó y sobre el que el robot ejecutaría la navegación. Posteriormente, se realizó la conexión con un control de PS4 para poder controlar los movimientos del LoCoBot y llevarlo a los lugares que se deseaban mapear. (Imagen PS4)
 
-### Mapeo y visualización en Rviz
+### ** Mapeo y visualización en Rviz
 
 A continuación, mediante los siguientes comandos de _roslaunch_ se inicializaron los sistemas necesarios para comenzar a navegar en el espacio.
 
@@ -46,8 +46,8 @@ Como se puede observar, el mapa
 
 
 
-## Navegación autónoma
-## Sistema completo
+## * Navegación autónoma
+## * Sistema completo
 
 ***
 
