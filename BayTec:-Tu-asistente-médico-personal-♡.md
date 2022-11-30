@@ -164,6 +164,7 @@ Uno de los objetivos de BayTec es llegar a las habitaciones de los pacientes, lo
 
 El primer paso fue definir el espacio sobre el que se realizaría el mapeo. Para esto, el equipo construyó dos habitaciones con estructuras de madera, los cuales se colocaron en un cuarto más grande. (Imagen salón)
 
+![espacio de trabajo](https://user-images.githubusercontent.com/75114333/204881444-689e0a1e-900b-47fe-b273-ca39e0a3cb78.jpg)
 
 Este fue el espacio que se delimitó y sobre el que el robot ejecutaría la navegación. Posteriormente, se realizó la conexión con un control de PS4 para poder controlar los movimientos del LoCoBot y llevarlo a los lugares que se deseaban mapear. (Imagen PS4)
 
