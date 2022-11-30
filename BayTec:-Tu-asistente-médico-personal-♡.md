@@ -91,6 +91,7 @@ El programa que utilizamos para el reconocimiento facial fue proporcionado por e
 Específicamente usamos la librería de OpenCV para la captura de video de la cámara web en una definición establecida, tomar un frame de este, escalar a ¼ de su tamaño para así tener una mayor rapidez en el procesamiento, pasar de BGR (formato usado por OpenCV) a RGB (formato usado en el programa),  mostrar el video de salida ya con la detección de rostro, su etiquetado correspondiente y el cierre del programa al presionar la tecla “q”.
 El módulo “face_recognition” intentar  reconocer, de una manera semejantemente al humano,  la cara de un individuo mediante diferentes algoritmos de machine learning, los cuales dividiremos en 4 puntos esenciales:
 
+![imagen](https://user-images.githubusercontent.com/75091603/204874810-d7b1791c-875c-4836-af15-9310cb0cd33c.png)
 
 Representación del funcionamiento del face recognition.
 
@@ -105,14 +106,19 @@ Dibujar una flecha en dirección al vecino más oscuro
 Promediar la dirección en cuadrados de 16x16
 Para encontrar el rostro se busca el pedazo de la imagen que más se parezca a un patrón HOG extraído de una base de datos entrenada.
 
+![imagen](https://user-images.githubusercontent.com/75091603/204874210-ffedf8e1-0cb8-4624-960d-cefe07e50644.png)
+Representación de los puntos 1 y 2
 
+![imagen](https://user-images.githubusercontent.com/75091603/204874256-4e958767-682e-4958-932a-ad38cb3fdd9c.png)
+Representación del punto 3
 
-a) Representación de los puntos 1 y 2 b) Representación del punto 3.
-c) Representación de los puntos 4 y 5.
+![imagen](https://user-images.githubusercontent.com/75091603/204874321-cb20d147-9714-4f0c-8cef-7d07c9cc7f75.png)
+Representación de los puntos 4 y 5
 
-* #### Posing and Projecting Faces
+* ### Posing and Projecting Faces
 Ya que las computadoras no reconocen como un mismo rostro cuando este está volteando en otra dirección trataremos de deformar la imagen para que sea similar a las demás mediante el algoritmo de Face Landmark Estimation, el cual con 68 puntos específicos que existen en cada rostro entrena una machine learning para que estos puedan ser encontrados en cualquier rostro y dependiendo de su ubicación podamos hacer transformaciones afines(rotación, escala, etc..) para centrar el rostro lo mejor posible.
 
+![imagen](https://user-images.githubusercontent.com/75091603/204874058-a9262eaf-88c2-47d7-8c3f-206c6569b7ea.png)
 
 Ejemplificación del algoritmo de Face Landmarks y transformación afín.
 
@@ -120,9 +126,12 @@ Ejemplificación del algoritmo de Face Landmarks y transformación afín.
 En esta parte básicamente hacemos mediciones específicas del rostro desconocido para que pueda ser comparada y asignada a un rostro conocido con los valores más cercanos, esto lo hacemos mediante una Deep Convolutional Neural Network(CNN) la cual, gracias al entrenamiento, en el que toma 2 imágenes del mismo rostro y una tercera de otro rostro, ha decidido hacer las 128 mejores mediciones en la que las primeras dos imágenes tengan los datos más similares, mientras que la tercera los difernetes, para poder así realizar reconocimientos precisos.
 
 
+![imagen](https://user-images.githubusercontent.com/75091603/204873994-81a2b305-a0e2-4faf-a075-ffc7b99ad356.png)
 
 Ejemplificación del entrenamiento de la CNN.
 
+
+![imagen](https://user-images.githubusercontent.com/75091603/204873833-aefdc211-bfd0-4a8f-a234-72a0cba758e0.png)
 
 128 mediciones generadas a partir de la imagen.
 
