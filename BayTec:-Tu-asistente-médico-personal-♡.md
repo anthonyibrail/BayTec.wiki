@@ -138,7 +138,7 @@ Una vez obtenido el marco de referencia, se ubicaron los puntos clave entre los 
 
 1. Finalmente, BayTec regresará a su punto de inicio en la espera de volver a realizar la rutina con la hora programada en App BayTec.
 
-**Nota: **A partir del punto 3 se reproduce un audio para una interacción más amigable de BayTec con el espacio de trabajo y con el paciente.
+**Nota:** A partir del punto 3 se reproduce un audio para una interacción más amigable de BayTec con el espacio de trabajo y con el paciente.
 
 ***
 
