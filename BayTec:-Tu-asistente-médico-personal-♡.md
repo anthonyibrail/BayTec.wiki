@@ -62,6 +62,8 @@ Librerías para Raspberry Pi 4:
 | gTTs | ```pip install gTTs``` |
 | playsound | ```pip install playsound``` |
 
+* ## Visión
+
 
 * ## Mapeo
 
@@ -79,16 +81,32 @@ Este fue el espacio que se delimitó y sobre el que el robot ejecutaría la nave
 A continuación, mediante los siguientes comandos de _roslaunch_ se inicializaron los sistemas necesarios para comenzar a navegar en el espacio.
 
 `roslaunch xslocobot_nav xslocobot_nav.launch locobot_model:=locobot_wx250s use_lidar:=true use_rviz:=true rtabmap_args:=-d`
+
 `roslaunch xslocobot_joy xslocobot_joy.launch locobot_model:=tocobot_wx250s launch_driver:=false`
 
 Posteriormente, se procedió a realizar la navegación controlada a través del espacio delimitado previamente. Para esto, se llevó el robot a puntos separados por aproximadamente un metro, en los cuales se realizó una rotación de 360° de manera lenta para que este pudiera caṕturar la información sobre el lugar. Una vez realizado esto, se observó en el software Rviz el resultado obtenido, el cual se ve de la siguiente manera: (imagen Rviz)
 
-Como se puede observar, el mapa 
+Como se puede observar, el mapa cuenta con una representación gráfica del espacio de trabajo. Así como con mapas de costo global y local(global and local costmap), los cuales indican al robot cuáles son sus límites y así evitar chocar con obstáculos y paredes.
 
-
-
+Una vez creado el mapa, este se guarda en una ubicación predeterminada y se encuentra listo para usarse y proceder con la navegación autónoma.
 
 * ## Navegación autónoma
+
+Una vez creado el mapa y que se ha verificado que es correcto, se puede continuar con la navegación autónoma. Para realizar esto, fue necesario primero ubicar el marco de referencia y establecer los puntos clave para el funcionamiento de nuestro sistema.
+
+1. Marco de referencia
+
+El mapa se encuentra ubicado en el II cuadrante del plano cartesiano. De la siguiente manera: (Imagen mapa con cuadrante)
+
+El eje x llega hasta aproximadamente -3 unidades y el eje y hasta 5 unidades.
+
+2. Coordenadas clave
+
+Una vez obtenido el marco de referencia, se ubicaron los puntos clave entre los cuáles estaría navegando el LoCoBot. Estos corresponden a la ubicación de las dos habitaciones, así como la mesa en la que se encuentran los pastilleros. Las coordenadas aproximadas son: (coordenadas).
+
+3. Movimiento de LoCoBot
+
+
 * ## Sistema completo
 
 ***
