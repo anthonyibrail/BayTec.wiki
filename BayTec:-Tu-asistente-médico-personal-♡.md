@@ -85,6 +85,61 @@ En cuanto a Sistemas Embebidos y IoT se utiliza la tarjeta **Raspberry Pi 3B+** 
 ![Duodécimo entregable_ Entrega semanal (2)](https://user-images.githubusercontent.com/75114333/204677861-c81d7413-1cb9-4474-a718-b590e406cc1e.png)
 
 * ## Visión
+* ### Reconocimiento Facial
+Cómo solicitud del profesor y para agregar una mayor complejidad al proyecto, incluimos un sistema de seguridad, mediante un programa de reconocimiento facial, que permite acceder a la parte de control por visión del robot únicamente a los usuarios previamente registrados mediante imágenes de cara completa y nombre de usuario en una base de datos.
+El programa que utilizamos para el reconocimiento facial fue proporcionado por el profesor como material de clase, dicho programa está dividido en tres archivos y la base de datos. Estos están escritos en python y funcionan principalmente gracias a la librería de OpenCV para la adquisición de video y el módulo de “face recognition”, autoría de Adam Geitgey.
+Específicamente usamos la librería de OpenCV para la captura de video de la cámara web en una definición establecida, tomar un frame de este, escalar a ¼ de su tamaño para así tener una mayor rapidez en el procesamiento, pasar de BGR (formato usado por OpenCV) a RGB (formato usado en el programa),  mostrar el video de salida ya con la detección de rostro, su etiquetado correspondiente y el cierre del programa al presionar la tecla “q”.
+El módulo “face_recognition” intentar  reconocer, de una manera semejantemente al humano,  la cara de un individuo mediante diferentes algoritmos de machine learning, los cuales dividiremos en 4 puntos esenciales:
+
+
+Representación del funcionamiento del face recognition.
+
+
+* ### Face Detection
+
+Para la detección de rostros usamos un método llamado Histogram of Oriented Gradients(HOG), donde primero tenemos que: 
+
+Pasar la imagen a blanco y negro
+Comparar el valor de negro de cada pixel respecto a sus vecinos 
+Dibujar una flecha en dirección al vecino más oscuro
+Promediar la dirección en cuadrados de 16x16
+Para encontrar el rostro se busca el pedazo de la imagen que más se parezca a un patrón HOG extraído de una base de datos entrenada.
+
+
+
+a) Representación de los puntos 1 y 2 b) Representación del punto 3.
+c) Representación de los puntos 4 y 5.
+
+* #### Posing and Projecting Faces
+Ya que las computadoras no reconocen como un mismo rostro cuando este está volteando en otra dirección trataremos de deformar la imagen para que sea similar a las demás mediante el algoritmo de Face Landmark Estimation, el cual con 68 puntos específicos que existen en cada rostro entrena una machine learning para que estos puedan ser encontrados en cualquier rostro y dependiendo de su ubicación podamos hacer transformaciones afines(rotación, escala, etc..) para centrar el rostro lo mejor posible.
+
+
+Ejemplificación del algoritmo de Face Landmarks y transformación afín.
+
+* ### Encoding Faces
+En esta parte básicamente hacemos mediciones específicas del rostro desconocido para que pueda ser comparada y asignada a un rostro conocido con los valores más cercanos, esto lo hacemos mediante una Deep Convolutional Neural Network(CNN) la cual, gracias al entrenamiento, en el que toma 2 imágenes del mismo rostro y una tercera de otro rostro, ha decidido hacer las 128 mejores mediciones en la que las primeras dos imágenes tengan los datos más similares, mientras que la tercera los difernetes, para poder así realizar reconocimientos precisos.
+
+
+
+Ejemplificación del entrenamiento de la CNN.
+
+
+128 mediciones generadas a partir de la imagen.
+
+* ### Finding the person’s name from the encoding
+Para encontrar a la persona a la que pertenece el rostro en nuestra base de datos se usa un Support Vector Machine(SVM) Classifier, el cual se entrena para tomar los valores de la medición de una nueva imagen y encontrar a la persona que tenga imágenes con los valores más cercanos.
+
+* ### Base de Datos
+Para la creación de de la base de datos es necesario crear una carpeta con el nombre “known_faces” en la que dentro de ella se crearán carpetas independientes con el nombre de cada uno de los usuarios, dentro de ellas podrán colocar sus respectivas imágenes.
+
+Ejemplificación del correcto orden de la base de datos.
+
+* ### Demostración
+Una vez implementados estos pasos llegamos a un resultado en el que con unos “if” logramos condicionar el acceso al programa para controlar el robot, el cual únicamente nos será accedido si somos reconocidos por este.
+
+                
+Ejemplificación del correcto resultado del programa.
+
 
 
 * ## Mapeo
