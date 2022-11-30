@@ -121,23 +121,23 @@ Una vez obtenido el marco de referencia, se ubicaron los puntos clave entre los 
 
 * ## Sistema completo
 
-1. Se empezará por mapear la zona de trabajo con el sensor LIDAR en el que el LoCoBot estará repartiendo las pastillas a los pacientes para que se guarde el espacio de trabajo.
+1. Se empezará por mapear la zona de trabajo con el sensor **LIDAR** en el que el **LoCoBot** estará repartiendo las pastillas a los pacientes para que se guarde el espacio de trabajo.
 
-1. Mediante la App BayTec se asignará la habitación, pastillero y horario para la entrega de pastillas de los pacientes, esta información se guardará en la base de datos de Firebase.
+1. Mediante la **App BayTec** se asignará la habitación, pastillero y horario para la entrega de pastillas de los pacientes, esta información se guardará en la base de datos de **Firebase**.
 
-1. BayTec activará la rutina de recolección de pastillas al momento de que coincida la hora actual con la recibida de la base de datos en Firebase.
+1. **BayTec** activará la rutina de recolección de pastillas al momento de que coincida la hora actual con la recibida de la base de datos en **Firebase**.
 
-1. Después de recoger las pastillas irá a la habitación asignada previamente en la App de BayTec.
+1. Después de recoger las pastillas irá a la habitación asignada previamente en la **App BayTec**.
 
-1. Entrará a la habitación asignada y hará un match entre el paciente asignado con la Cámara Web Perfect Choice mediante el algoritmo de Reconocimiento facial, si coincide paciente asignado con el reconocimiento facial hará la entrega de las pastillas, si no hace match se regresará a la base sin haber entregado las pastillas.
+1. Entrará a la habitación asignada y hará un match entre el paciente asignado con la **Cámara Web Perfect Choice** mediante el algoritmo de **Reconocimiento facial**, si coincide paciente asignado con el reconocimiento facial hará la entrega de las pastillas, si no hace match se regresará a la base sin haber entregado las pastillas.
 
 1. Si entregó las pastillas, el siguiente movimiento será tomar los signos vitales, para ello se tomará primero la temperatura con el **Sensor de Temperatura GY-906** que estará a un costado del gripper del LoCoBot el cual hará una rotación de 90° para mayor comodidad del paciente, luego el gripper dará un giro de 180° dado que el **Sensor de Oxigenación y Frecuencia cardiaca MAX30102 ** estará del lado contrario y tomará dichos signos.
 
 1. Los datos de esos signos vitales se enviarán a la base de datos de **ThingSpeak** mediante la **Raspberry Pi 3B+** para que en la App de **ThingView Free** se visualicen las tomas de los signos vitales en gráficas del paciente en cuestión.
 
-1. Finalmente, BayTec regresará a su punto de inicio en la espera de volver a realizar la rutina con la hora programada en App BayTec.
+1. Finalmente, **BayTec** regresará a su punto de inicio en la espera de volver a realizar la rutina con la hora programada en **App BayTec**.
 
-**Nota:** A partir del punto 3 se reproduce un audio para una interacción más amigable de BayTec con el espacio de trabajo y con el paciente.
+**Nota:** A partir del punto 3 se reproduce un audio para una interacción más amigable de **BayTec** con el espacio de trabajo y con el paciente.
 
 ***
 
