@@ -137,7 +137,9 @@ Ejemplificación del correcto orden de la base de datos.
 * ### Demostración
 Una vez implementados estos pasos llegamos a un resultado en el que con unos “if” logramos condicionar el acceso al programa para controlar el robot, el cual únicamente nos será accedido si somos reconocidos por este.
 
-                
+     
+![imagen](https://user-images.githubusercontent.com/75091603/204873435-c916f506-4f58-4f25-867a-a277d11ad3d4.png)
+           
 Ejemplificación del correcto resultado del programa.
 
 
