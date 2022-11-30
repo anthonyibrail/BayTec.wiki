@@ -62,6 +62,18 @@ Librerías para Raspberry Pi 4:
 | gTTs | ```pip install gTTs``` |
 | playsound | ```pip install playsound``` |
 
+
+* ## Sistemas Embebidos, IoT y Big Data
+La obtención de la información es importante para llevar un seguimiento de los signos vitales y para la programación de los cuartos y pastilleros del paciente, para la parte de IoT y Big Data se creó la App BayTec en App Inventor para la asignación de habitaciones, pastilleros y horarios asignados para cada paciente.
+
+![Duodécimo entregable_ Entrega semanal](https://user-images.githubusercontent.com/75114333/204677536-6d9ee1c7-2c17-428e-b60c-4f0f8774c0a9.png)
+
+![Duodécimo entregable_ Entrega semanal (1)](https://user-images.githubusercontent.com/75114333/204677614-c39ca317-2833-4ca4-b926-a0202c4db10a.png)
+
+En cuanto a Sistemas Embebidos y IoT se utiliza la tarjeta **Raspberry Pi 3B+** junto a los sensores **Sensor de Temperatura GY-906** y **Sensor de Oxigenación y Frecuencia cardiaca MAX30102** para la obtención de los signos vitales del paciente que se verán reflejados en la App de ThingView Free.
+
+![Duodécimo entregable_ Entrega semanal (2)](https://user-images.githubusercontent.com/75114333/204677861-c81d7413-1cb9-4474-a718-b590e406cc1e.png)
+
 * ## Visión
 
 
