@@ -121,7 +121,6 @@ Una vez obtenido el marco de referencia, se ubicaron los puntos clave entre los 
 
 * ## Sistema completo
 
-***
 1. Se empezará por mapear la zona de trabajo con el sensor LIDAR en el que el LoCoBot estará repartiendo las pastillas a los pacientes para que se guarde el espacio de trabajo.
 
 1. Mediante la App BayTec se asignará la habitación, pastillero y horario para la entrega de pastillas de los pacientes, esta información se guardará en la base de datos de Firebase.
