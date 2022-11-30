@@ -64,7 +64,7 @@ Librerías para Raspberry Pi 4:
 
 
 * ## Sistemas Embebidos, IoT y Big Data
-La obtención de la información es importante para llevar un seguimiento de los signos vitales y para la programación de los cuartos y pastilleros del paciente, para la parte de IoT y Big Data se creó la App BayTec en App Inventor para la asignación de habitaciones, pastilleros y horarios asignados para cada paciente.
+La obtención de la información es importante para llevar un seguimiento de los signos vitales y para la programación de los cuartos y pastilleros del paciente, para la parte de IoT y Big Data se creó la App BayTec en App Inventor para la asignación de habitaciones, pastilleros y horarios asignados para cada paciente y la información es guardada en la base de datos de [Firebase](https://firebase.google.com/).
 
 ![Duodécimo entregable_ Entrega semanal](https://user-images.githubusercontent.com/75114333/204677536-6d9ee1c7-2c17-428e-b60c-4f0f8774c0a9.png)
 
