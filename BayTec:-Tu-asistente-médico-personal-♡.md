@@ -86,8 +86,9 @@ En cuanto a Sistemas Embebidos y IoT se utiliza la tarjeta **Raspberry Pi 3B+** 
 
 * ## Visión
 * ### Reconocimiento Facial
-Cómo solicitud del profesor y para agregar una mayor complejidad al proyecto, incluimos un sistema de seguridad, mediante un programa de reconocimiento facial, que permite acceder a la parte de control por visión del robot únicamente a los usuarios previamente registrados mediante imágenes de cara completa y nombre de usuario en una base de datos.
-El programa que utilizamos para el reconocimiento facial fue proporcionado por el profesor como material de clase, dicho programa está dividido en tres archivos y la base de datos. Estos están escritos en python y funcionan principalmente gracias a la librería de OpenCV para la adquisición de video y el módulo de “face recognition”, autoría de Adam Geitgey.
+Decidimos agregar un programa de reconocimiento facial que trabaja con inteligencia artificial, como medida de seguridad para que los medicamentos solo sean entregados a los pacientes asignados, previamente registrados mediante imágenes de cara completa y nombre de usuario en una base de datos.
+
+El programa que utilizamos para el reconocimiento facial fue proporcionado por el profesor como material en clase de visión por cpomputadora, dicho programa está dividido en tres archivos y la base de datos. Estos están escritos en python y funcionan principalmente gracias a la librería de OpenCV para la adquisición de video y el módulo de “face recognition”, autoría de Adam Geitgey.
 Específicamente usamos la librería de OpenCV para la captura de video de la cámara web en una definición establecida, tomar un frame de este, escalar a ¼ de su tamaño para así tener una mayor rapidez en el procesamiento, pasar de BGR (formato usado por OpenCV) a RGB (formato usado en el programa),  mostrar el video de salida ya con la detección de rostro, su etiquetado correspondiente y el cierre del programa al presionar la tecla “q”.
 El módulo “face_recognition” intentar  reconocer, de una manera semejantemente al humano,  la cara de un individuo mediante diferentes algoritmos de machine learning, los cuales dividiremos en 4 puntos esenciales:
 
@@ -140,6 +141,8 @@ Para encontrar a la persona a la que pertenece el rostro en nuestra base de dato
 
 * ### Base de Datos
 Para la creación de de la base de datos es necesario crear una carpeta con el nombre “known_faces” en la que dentro de ella se crearán carpetas independientes con el nombre de cada uno de los usuarios, dentro de ellas podrán colocar sus respectivas imágenes.
+
+![imagen](https://user-images.githubusercontent.com/75091603/204875835-fb1b4046-69ae-4175-b2b9-4efd8ae3c94a.png)
 
 Ejemplificación del correcto orden de la base de datos.
 
