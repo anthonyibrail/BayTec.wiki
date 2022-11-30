@@ -54,13 +54,20 @@ Librerías para [LoCoBot WX250](https://www.trossenrobotics.com/locobot-wx250.as
 | ------------------ | :-----: |
 | gTTs | ```pip install gTTs``` |
 | playsound | ```pip install playsound``` |
+| paho-mqtt | ```pip install paho-mqtt``` |
+| psutil | ```pip install psutil``` |
+| firebase | ```pip install firebase``` |
+| numpy | ```pip install numpy``` |
+| face_recognition | ```pip install face_recognition``` |
+| smbus2 | ```pip install smbus2``` |
+| MLX90614 | ```pip install pymlx90614``` |
 
 Librerías para Raspberry Pi 4:
 
 | Nombre de librería | Comando |
 | ------------------ | :-----: |
-| gTTs | ```pip install gTTs``` |
-| playsound | ```pip install playsound``` |
+| paho-mqtt | ```pip install paho-mqtt``` |
+| psutil | ```pip install psutil``` |
 
 
 * ## Sistemas Embebidos, IoT y Big Data
