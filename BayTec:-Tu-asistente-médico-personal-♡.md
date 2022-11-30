@@ -80,7 +80,7 @@ La obtención de la información es importante para llevar un seguimiento de los
 
 ![Duodécimo entregable_ Entrega semanal (1)](https://user-images.githubusercontent.com/75114333/204677614-c39ca317-2833-4ca4-b926-a0202c4db10a.png)
 
-En cuanto a Sistemas Embebidos y IoT se utiliza la tarjeta **Raspberry Pi 3B+** junto a los sensores **Sensor de Temperatura GY-906** y **Sensor de Oxigenación y Frecuencia cardiaca MAX30102** para la obtención de los signos vitales del paciente que se verán reflejados en la App de ThingView Free.
+En cuanto a Sistemas Embebidos y IoT se utiliza la tarjeta **Raspberry Pi 3B+** junto a los sensores **Sensor de Temperatura GY-906** y **Sensor de Oxigenación y Frecuencia cardiaca MAX30102** para la obtención de los signos vitales del paciente que se enviarán a la base de datos de **ThingSpeak** y los datos se verán reflejados en la **App ThingView Free**.
 
 ![Duodécimo entregable_ Entrega semanal (2)](https://user-images.githubusercontent.com/75114333/204677861-c81d7413-1cb9-4474-a718-b590e406cc1e.png)
 
