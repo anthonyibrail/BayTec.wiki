@@ -154,6 +154,8 @@ Una vez implementados estos pasos llegamos a un resultado en el que con unos “
            
 Ejemplificación del correcto resultado del programa.
 
+* ## Recolección de objetos´
+
 
 
 * ## Mapeo
