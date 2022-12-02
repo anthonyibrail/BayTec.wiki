@@ -14,17 +14,77 @@ Proyecto de Robótica - Semestre AD 2022
 
 ***
 
-Hace un par de años una pandemia golpeó al mundo entero causando que el personal médico se desgastara dando toda la atención posible por atender a las personas infectadas, al mismo tiempo, ellos también se cuidaran más para evitar ser contagiados y así no ser un riesgo para esparcir el coronavirus (COVID‑19) provocado por el virus SARS-CoV-2. Ante esta situación, se plantea una opción para el cuidado de pacientes que requieran una atención **NO** intensiva para la toma de signos vitales y la recolección y entrega de pastillas mediante la tecnología del [LoCoBot WX250](https://www.trossenrobotics.com/locobot-wx250.aspx).
+Hace un par de años una pandemia golpeó al mundo entero causando que el personal médico se desgastara dando toda la atención posible por atender a las personas infectadas, al mismo tiempo, ellos también se cuidaran más para evitar ser contagiados y así no ser un riesgo para esparcir el coronavirus (COVID‑19) provocado por el virus SARS-CoV-2.
+
+La población de 60 años y más pasó de 5 a 15.1 millones, entre 1990 y 2020. Lo cual representa el 6% y 12% de la población total respectivamente. 
+Y si tenemos en cuenta estos datos nos damos cuenta que las personas mayores son una gran parte de nuestra sociedad y a la cual no se les da la atención que se merecen.
+
+Un estudio realizado por el INEGI sobre el censo realizado en 2021, este trabajo es de suma importancia porque nos da una base en la cual trabajar para saber a qué nos estaremos enfrentando y cual es la cantidad de adultos mayores a los cuales este proyecto puede tener un alcance en un futuro. Y donde también observamos datos perturbadores acerca de las instituciones de salud y como el 20% de los adultos mayores no están afiliados a alguna de ellas  [[1]](https://github.com/anthonyibrail/BayTec/wiki/BayTec:-Tu-asistente-m%C3%A9dico-personal-%E2%99%A1#referencias). 
+
+Ante esta situación, se plantea una opción para el cuidado de pacientes que requieran una atención **NO** intensiva para la toma de signos vitales y la recolección y entrega de pastillas mediante la tecnología del [LoCoBot WX250](https://www.trossenrobotics.com/locobot-wx250.aspx).
 
 ***
 
-# OBJETIVO
+# OBJETIVO DE PROYECTO
 
 ***
 
 BayTec será un robot enfermero capaz de realizar la recolección de datos de los principales 
 signos vitales de cada uno de los usuarios, así como hacer la entrega de medicamentos 
 en un horario establecido.
+
+***
+
+# ALCANCE DEL PROYECTO
+
+***
+
+
+* ## Navegación autónoma en espacio establecido
+  * Detección de obstáculos
+  * Entrega correcta de medicamentos
+* ## Envío y recolección de datos - Sistemas embebidos, IoT y Big Data
+  * Temperatura
+  * Oxigenación
+  * Frecuencia cardiaca
+* ## Escalable
+  * Se puede adaptar para la recolección y entrega de objetos pequeños para alguna otra situación.
+
+***
+# PLANOS DE INGENIERÍA
+
+***
+## Planos de construcción mecánica
+
+![Quinto entregable_ Planos de ingeniería](https://user-images.githubusercontent.com/75114333/205376228-2c9ea745-a939-43d1-9fac-fb9a99bd1e39.png)
+
+![Quinto entregable_ Planos de ingeniería (1)](https://user-images.githubusercontent.com/75114333/205376226-57f37eaa-3451-418d-a6fc-03d1a1992d59.png)
+
+## Diagrama de conexiones eléctricas
+
+Diagrama de conexiones de los sensores GY-906 y MAX30102 hacia la Raspberry Pi 3B+:
+
+![Quinto entregable_ Planos de ingeniería (2)](https://user-images.githubusercontent.com/75114333/205376220-ae29e41f-dc2d-407f-a31e-fb53b82be865.png)
+
+## Diagramas de flujo de software
+
+Diagramas de flujo de software de la rutina que hará BayTec:
+
+![Quinto entregable_ Planos de ingeniería (3)](https://user-images.githubusercontent.com/75114333/205376219-f4834bbd-4e04-4a13-b68a-1ba1019c6dc4.png)
+
+![Quinto entregable_ Planos de ingeniería (4)](https://user-images.githubusercontent.com/75114333/205376212-5c9a370e-5a57-4634-935f-195ba62d22cd.png)
+
+## Diagrama de interconexión entre sistemas
+
+Relación de las tecnologías a utilizar para la realización del proyecto:
+
+![Quinto entregable_ Planos de ingeniería (5)](https://user-images.githubusercontent.com/75114333/205376196-6c5dc539-178b-4098-9d27-942d0aa4a4b4.png)
+
+
+
+
+
+
 
 ***
 
