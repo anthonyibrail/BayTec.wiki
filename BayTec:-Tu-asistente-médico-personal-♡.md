@@ -21,7 +21,7 @@ Y si tenemos en cuenta estos datos nos damos cuenta que las personas mayores son
 
 Un estudio realizado por el INEGI sobre el censo realizado en 2021, este trabajo es de suma importancia porque nos da una base en la cual trabajar para saber a qué nos estaremos enfrentando y cual es la cantidad de adultos mayores a los cuales este proyecto puede tener un alcance en un futuro. Y donde también observamos datos perturbadores acerca de las instituciones de salud y como el 20% de los adultos mayores no están afiliados a alguna de ellas  [[1]](https://github.com/anthonyibrail/BayTec/wiki/BayTec:-Tu-asistente-m%C3%A9dico-personal-%E2%99%A1#referencias). 
 
-Ante esta situación, se plantea una opción para el cuidado de pacientes que requieran una atención **NO** intensiva para la toma de signos vitales y la recolección y entrega de pastillas mediante la tecnología del [LoCoBot WX250](https://www.trossenrobotics.com/locobot-wx250.aspx).
+Ante esta situación, se plantea una opción de concepto para el cuidado de pacientes que requieran una atención **NO** intensiva para la toma de signos vitales y la recolección y entrega de pastillas mediante la tecnología del [LoCoBot WX250](https://www.trossenrobotics.com/locobot-wx250.aspx).
 
 ***
 
@@ -122,8 +122,6 @@ Librerías para [LoCoBot WX250](https://www.trossenrobotics.com/locobot-wx250.as
 | firebase | ```pip install firebase``` |
 | numpy | ```pip install numpy``` |
 | face_recognition | ```pip install face_recognition``` |
-| smbus2 | ```pip install smbus2``` |
-| MLX90614 | ```pip install pymlx90614``` |
 
 Librerías para Raspberry Pi 4:
 
@@ -131,6 +129,8 @@ Librerías para Raspberry Pi 4:
 | ------------------ | :-----: |
 | paho-mqtt | ```pip install paho-mqtt``` |
 | psutil | ```pip install psutil``` |
+| smbus2 | ```pip install smbus2``` |
+| MLX90614 | ```pip install pymlx90614``` |
 
 
 * ## Sistemas Embebidos, IoT y Big Data
@@ -144,8 +144,17 @@ En cuanto a Sistemas Embebidos y IoT se utiliza la tarjeta **Raspberry Pi 3B+** 
 
 ![Duodécimo entregable_ Entrega semanal (2)](https://user-images.githubusercontent.com/75114333/204677861-c81d7413-1cb9-4474-a718-b590e406cc1e.png)
 
+También se hicieron unos cases para la colocación de los sensores al costado del gripper del LoCoBot, para ello, primero se consiguió el modelo y las medidas de la pinza del gripper:
+
+![Octavo entregable_ Entrega semanal (1)](https://user-images.githubusercontent.com/75114333/205381662-ee066c62-e2b9-4215-9fbd-41b51f29aa7d.png)
+
+Tomando dichas medidas se crearon los cases para después mandarlos a imprimir a las impresoras 3D:
+
+![Octavo entregable_ Entrega semanal (2)](https://user-images.githubusercontent.com/75114333/205381796-2e20d1a0-8fb4-4b64-9e66-4e3c839b90be.png)
+
+
 * ## Visión
-* ### Reconocimiento Facial
+  * ### Reconocimiento Facial
 Decidimos agregar un programa de reconocimiento facial que trabaja con inteligencia artificial, como medida de seguridad para que los medicamentos solo sean entregados a los pacientes asignados, previamente registrados mediante imágenes de cara completa y nombre de usuario en una base de datos.
 
 El programa que utilizamos para el reconocimiento facial fue proporcionado por el profesor como material en clase de visión por computadora, dicho programa está dividido en tres archivos y la base de datos. Estos están escritos en python y funcionan principalmente gracias a la librería de OpenCV para la adquisición de video y el módulo de “face recognition”, autoría de Adam Geitgey.
@@ -157,7 +166,7 @@ El módulo “face_recognition” intentar  reconocer, de una manera semejanteme
 Representación del funcionamiento del face recognition.
 
 
-* ### Face Detection
+  * ### Face Detection
 
 Para la detección de rostros usamos un método llamado Histogram of Oriented Gradients(HOG), donde primero tenemos que: 
 
@@ -176,14 +185,14 @@ Representación del punto 3
 ![imagen](https://user-images.githubusercontent.com/75091603/204874321-cb20d147-9714-4f0c-8cef-7d07c9cc7f75.png)
 Representación de los puntos 4 y 5
 
-* ### Posing and Projecting Faces
+  * ### Posing and Projecting Faces
 Ya que las computadoras no reconocen como un mismo rostro cuando este está volteando en otra dirección trataremos de deformar la imagen para que sea similar a las demás mediante el algoritmo de Face Landmark Estimation, el cual con 68 puntos específicos que existen en cada rostro entrena una machine learning para que estos puedan ser encontrados en cualquier rostro y dependiendo de su ubicación podamos hacer transformaciones afines(rotación, escala, etc..) para centrar el rostro lo mejor posible.
 
 ![imagen](https://user-images.githubusercontent.com/75091603/204874058-a9262eaf-88c2-47d7-8c3f-206c6569b7ea.png)
 
 Ejemplificación del algoritmo de Face Landmarks y transformación afín.
 
-* ### Encoding Faces
+  * ### Encoding Faces
 En esta parte básicamente hacemos mediciones específicas del rostro desconocido para que pueda ser comparada y asignada a un rostro conocido con los valores más cercanos, esto lo hacemos mediante una Deep Convolutional Neural Network(CNN) la cual, gracias al entrenamiento, en el que toma 2 imágenes del mismo rostro y una tercera de otro rostro, ha decidido hacer las 128 mejores mediciones en la que las primeras dos imágenes tengan los datos más similares, mientras que la tercera los difernetes, para poder así realizar reconocimientos precisos.
 
 
@@ -196,17 +205,17 @@ Ejemplificación del entrenamiento de la CNN.
 
 128 mediciones generadas a partir de la imagen.
 
-* ### Finding the person’s name from the encoding
+  * ### Finding the person’s name from the encoding
 Para encontrar a la persona a la que pertenece el rostro en nuestra base de datos se usa un Support Vector Machine(SVM) Classifier, el cual se entrena para tomar los valores de la medición de una nueva imagen y encontrar a la persona que tenga imágenes con los valores más cercanos.
 
-* ### Base de Datos
+  * ### Base de Datos
 Para la creación de de la base de datos es necesario crear una carpeta con el nombre “known_faces” en la que dentro de ella se crearán carpetas independientes con el nombre de cada uno de los usuarios, dentro de ellas podrán colocar sus respectivas imágenes.
 
 ![imagen](https://user-images.githubusercontent.com/75091603/204875835-fb1b4046-69ae-4175-b2b9-4efd8ae3c94a.png)
 
 Ejemplificación del correcto orden de la base de datos.
 
-* ### Demostración
+  * ### Demostración
 Una vez implementados estos pasos llegamos a un resultado en el que con unos “if” logramos condicionar el acceso al programa para controlar el robot, el cual únicamente nos será accedido si somos reconocidos por este.
 
      
@@ -214,7 +223,7 @@ Una vez implementados estos pasos llegamos a un resultado en el que con unos “
            
 Ejemplificación del correcto resultado del programa.
 
-* ## Recolección de objetos´
+* ## Recolección de objetos
 
 
 
@@ -222,15 +231,20 @@ Ejemplificación del correcto resultado del programa.
 
 Uno de los objetivos de BayTec es llegar a las habitaciones de los pacientes, los cuales tienen una ubicación especifíca y estática. Para poder cumplir con esto, primero fue necesario realizar un mapeo del lugar en el que se trasladaría. Este mapeo consiste en un conjunto de datos e imágenes que representan un espacio físico. El trabajo en conjunto del LIDAR y la cámara 3D del LoCoBot hicieron que fuera posible obtener este mapa. Los pasos que se siguieron son los siguientes:
 
-* ### Setup inicial y definición del espacio de trabajo
+  * ### Setup inicial y definición del espacio de trabajo
 
-El primer paso fue definir el espacio sobre el que se realizaría el mapeo. Para esto, el equipo construyó dos habitaciones con estructuras de madera, los cuales se colocaron en un cuarto más grande. (Imagen salón)
+El primer paso fue definir el espacio sobre el que se realizaría el mapeo. Para esto, el equipo construyó dos habitaciones con estructuras de madera, los cuales se colocaron en un cuarto más grande. 
+
+![Octavo entregable_ Entrega semanal](https://user-images.githubusercontent.com/75114333/205381209-0c0273e2-3928-474d-ad35-7c7b741693c7.png)
 
 ![espacio de trabajo](https://user-images.githubusercontent.com/75114333/204881444-689e0a1e-900b-47fe-b273-ca39e0a3cb78.jpg)
 
-Este fue el espacio que se delimitó y sobre el que el robot ejecutaría la navegación. Posteriormente, se realizó la conexión con un control de PS4 para poder controlar los movimientos del LoCoBot y llevarlo a los lugares que se deseaban mapear. (Imagen PS4)
+Este fue el espacio que se delimitó y sobre el que el robot ejecutaría la navegación. Posteriormente, se realizó la conexión con un control de PS4 para poder controlar los movimientos del LoCoBot y llevarlo a los lugares que se deseaban mapear. 
 
-* ### Mapeo y visualización en Rviz
+![image](https://user-images.githubusercontent.com/75114333/205378468-b2151ca8-5552-4239-b7c2-47b83bc5cee9.png)
+
+
+  * ### Mapeo y visualización en Rviz
 
 A continuación, mediante los siguientes comandos de _roslaunch_ se inicializaron los sistemas necesarios para comenzar a navegar en el espacio.
 
@@ -280,6 +294,11 @@ Una vez obtenido el marco de referencia, se ubicaron los puntos clave entre los 
 1. Finalmente, **BayTec** regresará a su punto de inicio en la espera de volver a realizar la rutina con la hora programada en **App BayTec**.
 
 **Nota:** A partir del punto 3 se reproduce un audio para una interacción más amigable de **BayTec** con el espacio de trabajo y con el paciente.
+
+* ## VIDEO FINAL
+
+Video del proyecto en el siguiente link:
+[BayTec: Tu asistente médico personal ♡](https://youtu.be/oMtpLIiOAt8)
 
 ***
 
@@ -334,5 +353,11 @@ Una vez obtenido el marco de referencia, se ubicaron los puntos clave entre los 
 1. Vallor, Shannon. "Carebots and caregivers: Sustaining the ethical ideal of care in the twenty-first century." Machine Ethics and Robot Ethics. Routledge, 2020. 137-154.
 
 1. Sparrow, Robert. "Robots in aged care: a dystopian future?." AI & society 31.4 (2016): 445-454.
+
+***
+# ANEXOS
+
+***
+Para acceder a los códigos se encuentran en el siguiente enlace: [Códigos](https://github.com/anthonyibrail/BayTec)
 
 ***
