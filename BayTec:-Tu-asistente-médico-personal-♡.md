@@ -14,12 +14,13 @@ Proyecto de Robótica - Semestre AD 2022
 
 ***
 
-Hace un par de años una pandemia golpeó al mundo entero causando que el personal médico se desgastara dando toda la atención posible por atender a las personas infectadas, al mismo tiempo, ellos también se cuidaran más para evitar ser contagiados y así no ser un riesgo para esparcir el coronavirus (COVID‑19) provocado por el virus SARS-CoV-2.
+Hoy en día vivimos en una sociedad donde todo se mueve de manera muy rápida y en donde la obtención de datos y poder predecir eventos con el uso de estos se ha vuelto una forma viable de mirar al “futuro”.
 
-La población de 60 años y más pasó de 5 a 15.1 millones, entre 1990 y 2020. Lo cual representa el 6% y 12% de la población total respectivamente. 
-Y si tenemos en cuenta estos datos nos damos cuenta que las personas mayores son una gran parte de nuestra sociedad y a la cual no se les da la atención que se merecen.
+Si bien es cierto que la tecnología se está apoderando del mundo, creemos que como equipo tenemos una responsabilidad con la sociedad como miembros de la misma y podemos hacer uso de las tecnologías emergentes para facilitar la obtención de datos que nos ayudaran a poder generar un impacto positivo.
 
-Un estudio realizado por el INEGI sobre el censo realizado en 2021, este trabajo es de suma importancia porque nos da una base en la cual trabajar para saber a qué nos estaremos enfrentando y cual es la cantidad de adultos mayores a los cuales este proyecto puede tener un alcance en un futuro. Y donde también observamos datos perturbadores acerca de las instituciones de salud y como el 20% de los adultos mayores no están afiliados a alguna de ellas  [[1]](https://github.com/anthonyibrail/BayTec/wiki/BayTec:-Tu-asistente-m%C3%A9dico-personal-%E2%99%A1#referencias). 
+La información censal de 1990 y 2020 indica que la población de 60 años y más pasó de 5 a 15.1 millones, lo cual representa 6% y 12% de la población total, respectivamente. Este incremento evidencia el proceso de envejecimiento que se observa a nivel mundial (INEGI). Y si tenemos en cuenta estos datos nos damos cuenta que las personas mayores son una gran parte de nuestra sociedad y a la cual no se les da la atención que se merecen.
+
+Un estudio realizado por el INEGI sobre el censo realizado en 2021, este trabajo es de suma importancia porque nos da una base en la cual trabajar para saber a qué nos estaremos enfrentando y cuál es la cantidad de adultos mayores a los cuales este proyecto puede tener un alcance en un futuro. Y donde también observamos datos perturbadores acerca de las instituciones de salud y como el 20% de los adultos mayores no están afiliados a alguna de ellas  [[1]](https://github.com/anthonyibrail/BayTec/wiki/BayTec:-Tu-asistente-m%C3%A9dico-personal-%E2%99%A1#referencias). 
 
 Ante esta situación, se plantea una opción de concepto para el cuidado de pacientes que requieran una atención **NO** intensiva para la toma de signos vitales y la recolección y entrega de pastillas mediante la tecnología del [LoCoBot WX250](https://www.trossenrobotics.com/locobot-wx250.aspx).
 
