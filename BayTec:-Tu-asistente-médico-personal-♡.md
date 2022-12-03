@@ -283,7 +283,10 @@ El eje x llega hasta aproximadamente -3 unidades y el eje y hasta 5 unidades.
 
 2. Coordenadas clave
 
-Una vez obtenido el marco de referencia, se ubicaron los puntos clave entre los cuáles estaría navegando el LoCoBot. Estos corresponden a la ubicación de las dos habitaciones, así como la mesa en la que se encuentran los pastilleros. Las coordenadas aproximadas son: (habitación 1: , habitación 2: , mesa de servicio:).
+Una vez obtenido el marco de referencia, se ubicaron los puntos clave entre los cuáles estaría navegando el LoCoBot. Estos corresponden a la ubicación de las dos habitaciones, así como la mesa en la que se encuentran los pastilleros. Las coordenadas aproximadas son:
+* habitación 1: [x=-1.4,y=2.2,yaw=0.087] 
+* habitación 2: [x=-1.55,y=2.2,yaw=3.14*1.05]
+* mesa de servicio:[x=-1.5,y=0.75,yaw=-math.pi/2].
 
 3. Movimiento de LoCoBot
 
