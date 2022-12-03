@@ -277,9 +277,9 @@ Una vez creado el mapa y que se ha verificado que es correcto, se puede continua
 
 1. Marco de referencia
 
-El mapa se encuentra ubicado en el II cuadrante del plano cartesiano. De la siguiente manera: (Imagen mapa con cuadrante)
+El mapa se encuentra ubicado en el II cuadrante del plano cartesiano. 
 
-El eje x llega hasta aproximadamente -3 unidades y el eje y hasta 5 unidades.
+En cuanto a dimensiones, el eje x llega hasta aproximadamente -3 unidades y el eje y hasta 5 unidades.
 
 2. Coordenadas clave
 
