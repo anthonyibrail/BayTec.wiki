@@ -225,7 +225,17 @@ Una vez implementados estos pasos llegamos a un resultado en el que con unos “
 Ejemplificación del correcto resultado del programa.
 
 
+* ## Recolección de objetos
 
+Para que BayTec lograra recolectar los pastilleros de los pacientes, se hizo uso del AR Tag que viene incorporado en el brazo del LoCoBot.
+![artag](https://user-images.githubusercontent.com/84928665/205418229-ea9a52b0-2ec8-47c5-86b9-d33d8c11085d.jpeg)
+
+
+En cada proceso de recolección de pastilleros, el robot coloca la cámara y el brazo de tal manera que el AR Tag sea visible para la cámara. Una vez que realiza esto, obtiene la posición del Tag respecto al brazo con una función predefinida. A continuación, coloca la cámara de manera que la superficie de la mesa de servicio sea claramente visible. 
+
+![mesa](https://user-images.githubusercontent.com/84928665/205418234-2a849e68-7b09-45a1-8380-2eab7937e6d1.jpeg)
+
+El siguiente paso consiste en realizar la detección de clusters y una vez que ha identificado los objetos sobre la mesa los etiqueta de la siguiente manera: "cluster_#cluster". Ya que tiene estas etiquetas, puede decidir cuál es el pastillero que debe recolectar según las instrucciones dadas.
 
 * ## Mapeo
 
@@ -252,7 +262,10 @@ A continuación, mediante los siguientes comandos de _roslaunch_ se inicializaro
 
 `roslaunch xslocobot_joy xslocobot_joy.launch locobot_model:=tocobot_wx250s launch_driver:=false`
 
-Posteriormente, se procedió a realizar la navegación controlada a través del espacio delimitado previamente. Para esto, se llevó el robot a puntos separados por aproximadamente un metro, en los cuales se realizó una rotación de 360° de manera lenta para que este pudiera caṕturar la información sobre el lugar. Una vez realizado esto, se observó en el software Rviz el resultado obtenido, el cual se ve de la siguiente manera: (imagen Rviz)
+Posteriormente, se procedió a realizar la navegación controlada a través del espacio delimitado previamente. Para esto, se llevó el robot a puntos separados por aproximadamente un metro, en los cuales se realizó una rotación de 360° de manera lenta para que este pudiera caṕturar la información sobre el lugar. Una vez realizado esto, se observó en el software Rviz el resultado obtenido, el cual se ve de la siguiente manera: 
+
+![WhatsApp Image 2022-12-02 at 8 10 52 PM(1)](https://user-images.githubusercontent.com/84928665/205418252-8ea3d6e2-ffcb-4b45-812a-e1c1e910cfd2.jpeg)
+
 
 Como se puede observar, el mapa cuenta con una representación gráfica del espacio de trabajo. Así como con mapas de costo global y local(global and local costmap), los cuales indican al robot cuáles son sus límites y así evitar chocar con obstáculos y paredes.
 
@@ -270,10 +283,13 @@ El eje x llega hasta aproximadamente -3 unidades y el eje y hasta 5 unidades.
 
 2. Coordenadas clave
 
-Una vez obtenido el marco de referencia, se ubicaron los puntos clave entre los cuáles estaría navegando el LoCoBot. Estos corresponden a la ubicación de las dos habitaciones, así como la mesa en la que se encuentran los pastilleros. Las coordenadas aproximadas son: (coordenadas).
+Una vez obtenido el marco de referencia, se ubicaron los puntos clave entre los cuáles estaría navegando el LoCoBot. Estos corresponden a la ubicación de las dos habitaciones, así como la mesa en la que se encuentran los pastilleros. Las coordenadas aproximadas son: (habitación 1: , habitación 2: , mesa de servicio:).
 
 3. Movimiento de LoCoBot
 
+Ya que se tienen definidas las coordenadas a las que navegará, se puede iniciar la navegación mediante funciones predefinidas. Asimismo, se incluyeron movimientos extra para poder lograr una navegación más precisa. Estos se hicieron, de igual manera. con funciones predefinidas en las que se le indicó si el movimiento sería a lo largo del eje X o un movimiento de rotación (yaw), además de la velocidad (m/s y rad/s) y la duración del movimiento.
+
+Mediante esta combinación de poses y movimientos, el robot es capaz de llegar a las habitaciones y la mesa de servicio de manera precisa.
 
 * ## Sistema completo
 
